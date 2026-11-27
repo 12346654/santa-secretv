@@ -1,0 +1,7 @@
+NOËL EN FAMILLE — installation
+Node.js 18+ requis, aucune dépendance. Dans ce dossier : node server.js
+Ouvrir http://localhost:3000 pour la démo. Le terminal affiche le lien administrateur : ajouter son chemin à http://localhost:3000.
+Pour les téléphones à distance, déployer ce dossier sur un hébergement Node.js avec HTTPS et disque persistant. Commande de démarrage : node server.js. PORT est fourni par l'hébergeur. DATA_FILE peut pointer vers un fichier sur le disque persistant (dossier existant). Une seule instance serveur. Ne jamais publier data.json ni le lien admin. Sauvegarder data.json en privé. Les liens personnels sont des secrets : les envoyer individuellement, pas dans le groupe familial. Toute personne possédant un lien peut accéder à son espace. Le serveur et son administrateur technique ont accès aux données. Pas de réinitialisation via l'interface. Pour recommencer intégralement, arrêter le serveur et archiver data.json avant de redémarrer (nouveaux liens).
+L'organisateur indique les fratries avec une lettre commune, puis valide. Le moteur privilégie zéro attribution entre frères/sœurs, sinon une seule attribution dirigée au maximum. Si impossible, il refuse. Les listes sont modifiables et les résultats persistants. Les listes non encore saisies seront visibles après leur enregistrement et actualisation. Le fichier HTML seul offre uniquement une démonstration locale, non synchronisée.
+
+Aucun code à saisir : le lien individuel suffit. La démo conserve une permutation unique en mémoire jusqu’au rechargement de la page.
